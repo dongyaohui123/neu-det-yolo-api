@@ -1,0 +1,30 @@
+{
+  "model": "yolov8n",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "imgsz": 320,
+  "epochs": 40,
+  "batch": 16,
+  "train_hours": 0.074,
+  "dataset_split": {
+    "train": 1260,
+    "val": 270,
+    "test": 270,
+    "total": 1800,
+    "classes": 6
+  },
+  "test_metrics": {
+    "mAP50": 0.7469,
+    "mAP50_95": 0.4304,
+    "precision": 0.6376,
+    "recall": 0.7447,
+    "per_class_ap50": {
+      "crazing": 0.44,
+      "inclusion": 0.8312,
+      "patches": 0.9137,
+      "pitted_surface": 0.8048,
+      "rolled-in_scale": 0.5707,
+      "scratches": 0.9207
+    },
+    "inference_ms_per_image": 1.82
+  }
+}
